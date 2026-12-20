@@ -1,200 +1,299 @@
-# 👋 Hi, I'm **Hemanth Kumar Divvela**
+```md
+<div align="center">
 
-### 💻 Python Full Stack Developer | 🤖 Generative AI Enthusiast | 🚀 Aspiring Software Engineer
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,45:111B3D,100:4F46E5&height=260&section=header&text=HEMANTH%20KUMAR&fontSize=55&fontColor=FFFFFF&fontAlignY=40&desc=DIVVELA%20%7C%20SOFTWARE%20DEVELOPER&descSize=18&descAlignY=60&animation=fadeIn" />
 
-Welcome to my GitHub! I'm a passionate **Python Full Stack Developer** with a strong interest in building scalable web applications and AI-powered solutions. I recently graduated with a **Bachelor of Technology in Information Technology** and enjoy transforming ideas into practical, real-world software.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=00F5FF&center=true&vCenter=true&width=750&lines=INITIALIZING+DEVELOPER+IDENTITY...;PYTHON+FULL+STACK+DEVELOPER;GENERATIVE+AI+%7C+MACHINE+LEARNING;ENGINEERING+THE+FUTURE+WITH+CODE" />
 
-I'm continuously expanding my knowledge in **Full Stack Development, Generative AI, and Machine Learning**, while building projects that solve meaningful problems.
+<br/>
 
+<img src="https://img.shields.io/badge/STATUS-ALWAYS%20BUILDING-00F5FF?style=flat-square&labelColor=080D1C" />
+<img src="https://img.shields.io/badge/MODE-INNOVATION-8B5CF6?style=flat-square&labelColor=080D1C" />
+<img src="https://img.shields.io/badge/LOCATION-HYDERABAD-00F5FF?style=flat-square&labelColor=080D1C" />
 
+<br/><br/>
 
-# 🙋 About Me
+**Not just writing code. Creating possibilities.**
 
-* 👨 **Name:** Hemanth Kumar Divvela
-* 🎓 **Education:** B.Tech in Information Technology (2021–2025)
-* 📍 **Location:** Hyderabad, Telangana, India
-* 💻 **Role:** Python Full Stack Developer
-* 🤖 **Interests:** Generative AI, Machine Learning & Web Development
-* 🌱 **Currently Learning:** Python Full Stack with Generative AI & DSA
-* 🎯 **Career Goal:** Software Engineer
-
-
-
-# 🎯 Career Objective
-
-I am an enthusiastic software developer seeking opportunities to build innovative, scalable, and user-centric applications. My goal is to contribute to impactful software projects while continuously learning modern technologies and growing as a Full Stack Software Engineer.
-
-
-
-# 💼 Internship Experience
-
-## 🏢 Data Science Intern — Coding Rajas Technologies
-
-During my internship, I gained practical experience in **Machine Learning** and **Data Analysis** using Python.
-
-### Key Responsibilities
-
-* 📊 Performed Exploratory Data Analysis (EDA)
-* 🐍 Worked with Python, Pandas, and NumPy
-* 🤖 Assisted in Machine Learning model development
-* 📈 Cleaned, transformed, and analyzed datasets
-* 🤝 Collaborated with the development team on real-world projects
-
-
-
-# 🚀 Featured Projects
-
-## 🤖 AI-Integrated Online Assessment Platform
-
-An AI-powered online examination platform that simplifies digital assessments for educational institutions.
-
-### Highlights
-
-* 🔐 Secure role-based authentication
-* 🤖 AI-powered question generation
-* 📝 Online examination management
-* 📊 Student & Teacher dashboards
-* 📈 Result management system
-* 📱 Responsive user interface
-
-**Tech Stack**
-
-React.js • Node.js • Express.js • MongoDB • JavaScript • JWT • OpenAI API
-
-
-## 👨‍💼 Employee Management System
-
-A web-based employee management application developed using Flask and MongoDB.
-
-### Highlights
-
-* 👨 Employee CRUD operations
-* 🔐 Secure authentication
-* 📊 Dashboard analytics
-* 📄 PDF report generation
-* 📑 Excel export functionality
-* 🔗 REST API integration
-
-**Tech Stack**
-
-Python • Flask • MongoDB • HTML • CSS • JavaScript • Pandas • PyMongo
-
-
-
-## 📱 QR Code Generator
-
-A lightweight web application that generates QR codes instantly for URLs and text with a clean and responsive interface.
-
-
-
-## ✅ To-Do List Application
-
-A simple task management application that helps users organize, track, and manage their daily activities efficiently.
-
-
-# 🛠️ Technical Skills
-
-### 💻 Programming Languages
-
-* 🐍 Python
-* 🌐 JavaScript
-* 🧱 HTML5
-* 🎨 CSS3
-
-### ⚙️ Frameworks & Technologies
-
-* ⚛️ React.js
-* 🌶️ Flask
-* 🟢 Node.js
-* 🚂 Express.js
-
-### 🗄️ Databases
-
-* 🍃 MongoDB Atlas
-* 🐬 SQL
-
-### 🤖 AI & Machine Learning
-
-* 🤖 Generative AI
-* 🧠 Machine Learning
-* 💬 OpenAI API
-* 📊 Scikit-learn
-
-### 📚 Libraries
-
-* 📈 Pandas
-* 🔢 NumPy
-* 🍃 PyMongo
-
-### 🔧 Tools
-
-* Git
-* GitHub
-* VS Code
-* Render
-* Vercel
-
-
-
-# 🌐 Connect With Me
-
-💼 **LinkedIn**
-[www.linkedin.com/in/hemanthkumardivvela/](http://www.linkedin.com/in/hemanthkumardivvela/)
-
-🐙 **GitHub**
-[github.com/Heus143](https://github.com/Heus143/)
-
-📧 **Email**
-[kumardivvelaa@gmail.com](mailto:kumardivvelaa@gmail.com)
-
-📍 **Location**
-Hyderabad, Telangana, India
-
-
-
-# 📚 Currently Learning
-
-* 🤖 Generative AI
-* 🐍 Advanced Python
-* ⚛️ React.js
-* ☁️ Cloud Deployment
-* 📚 Data Structures & Algorithms
-
-
-# 🎯 Goals
-
-* 🚀 Become a Software Engineer
-* 🤖 Build AI-powered applications
-* 💻 Master Full Stack Development
-* 🌍 Contribute to Open Source
-* ☁️ Learn Cloud & DevOps
-* 📈 Improve Problem-Solving Skills
-
-
-# 💡 Interests
-
-* 🤖 Artificial Intelligence
-* 💻 Full Stack Development
-* 📊 Machine Learning
-* ☁️ Cloud Computing
-* 🌐 Open Source
-* 📚 Continuous Learning
-
-
-
-# ⚡ Fun Fact
-
-> *"Every project is an opportunity to learn something new. I enjoy building software that solves real-world problems and continuously improving my skills as a developer."*
+</div>
 
 ---
 
-# ⭐ Thanks for Visiting
+<div align="center">
 
-Thank you for visiting my GitHub profile!
+# ◈ THE DIGITAL IDENTITY
 
-If you find my projects interesting or helpful:
+### `HUMAN CREATIVITY × ARTIFICIAL INTELLIGENCE`
 
-* ⭐ Star my repositories
-* 🤝 Connect with me on LinkedIn
-* 💬 Collaborate on exciting projects
-* 🚀 Let's build something amazing together!
+</div>
+
+Hey! I'm **Hemanth Kumar Divvela**, a B.Tech graduate in Information Technology, passionate about developing intelligent applications, modern web experiences and AI-powered solutions.
+
+I enjoy exploring the intersection of software engineering and artificial intelligence — turning concepts into functional products and continuously evolving as a developer.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ◉ PROFILE
+
+- 🎓 B.Tech — Information Technology
+- 📍 Hyderabad, India
+- 💻 Python Full Stack Developer
+- 🤖 Generative AI Enthusiast
+- 🚀 Aspiring Software Engineer
+
+</td>
+<td width="50%" valign="top">
+
+### ◉ CURRENT MISSION
+
+- Building full-stack applications
+- Exploring Generative AI
+- Learning advanced Python
+- Strengthening DSA fundamentals
+- Experimenting with intelligent systems
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+# ◈ TECHNOLOGY UNIVERSE
+
+*The tools behind the ideas.*
+
+</div>
+
+### `01 — CORE LANGUAGES`
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark" />
+</p>
+
+### `02 — FULL STACK ENGINEERING`
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=react,flask,nodejs,express,tailwind&theme=dark" />
+</p>
+
+### `03 — DATA & INTELLIGENCE`
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=for-the-badge" />
+</p>
+
+### `04 — DEVELOPER ENVIRONMENT`
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,render&theme=dark" />
+</p>
+
+---
+
+<div align="center">
+
+# ◈ PROJECT INTELLIGENCE
+
+**Ideas transformed into working applications.**
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ◉ 01. AI ASSESSMENT PLATFORM
+
+<img src="https://img.shields.io/badge/AI-POWERED-8B5CF6?style=flat-square" />
+<img src="https://img.shields.io/badge/FULL--STACK-00F5FF?style=flat-square" />
+
+An intelligent examination ecosystem designed to modernize digital assessments.
+
+- AI question generation from syllabus PDFs.
+- Admin and Student dashboards.
+- Timed assessments and auto-save.
+- Automatic submission and evaluation.
+- Role-based authentication.
+
+**TECH:** React · TypeScript · Supabase · Tailwind CSS · AI
+
+</td>
+<td width="50%" valign="top">
+
+### ◉ 02. EMPLOYEE MANAGEMENT SYSTEM
+
+<img src="https://img.shields.io/badge/PYTHON-BACKEND-3776AB?style=flat-square" />
+<img src="https://img.shields.io/badge/DATABASE-MONGODB-00ED64?style=flat-square" />
+
+A web-based platform for managing employee records and business data.
+
+- Employee CRUD operations.
+- MongoDB Atlas integration.
+- PDF report generation.
+- Excel export functionality.
+- Dashboard and data management.
+
+**TECH:** Python · Flask · MongoDB · PyMongo · JavaScript
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◉ 03. MOVIE RECOMMENDATION ENGINE
+
+<img src="https://img.shields.io/badge/MACHINE_LEARNING-8B5CF6?style=flat-square" />
+
+A content-based recommendation system that discovers movies based on similarity.
+
+- TF-IDF vectorization.
+- Cosine similarity.
+- Data preprocessing.
+- Recommendation analysis.
+
+**TECH:** Python · Pandas · NumPy · Scikit-learn
+
+</td>
+<td width="50%" valign="top">
+
+### ◉ 04. CREDIT CARD FRAUD DETECTION
+
+<img src="https://img.shields.io/badge/PREDICTIVE_ANALYTICS-00F5FF?style=flat-square" />
+
+A machine learning project focused on identifying potentially fraudulent transactions.
+
+- Data cleaning and feature engineering.
+- Random Forest classification.
+- Data balancing.
+- Precision, Recall and F1-score evaluation.
+
+**TECH:** Python · Pandas · NumPy · Scikit-learn
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+# ◈ NEXT-GEN BUILDS
+
+### `THE DEVELOPMENT PIPELINE IS NEVER EMPTY`
+
+<img src="https://img.shields.io/badge/STATUS-MORE%20PROJECTS%20COMING%20SOON-8B5CF6?style=for-the-badge" />
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=NEW+IDEAS+IN+PROGRESS...;NEW+TECHNOLOGIES+TO+EXPLORE...;NEW+SOLUTIONS+TO+ENGINEER...;STAY+TUNED+FOR+THE+NEXT+BUILD." />
+
+**More experiments. More engineering. More innovation.**
+
+</div>
+
+---
+
+<div align="center">
+
+# ◈ GITHUB COMMAND CENTER
+
+*An overview of my open-source journey.*
+
+<br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Heus143&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080D1C&title_color=00F5FF&icon_color=8B5CF6&text_color=E2E8F0" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Heus143&layout=compact&theme=tokyonight&hide_border=true&bg_color=080D1C&title_color=00F5FF&text_color=E2E8F0" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Heus143&theme=tokyonight&hide_border=true&background=080D1C&ring=00F5FF&fire=8B5CF6&currStreakLabel=00F5FF" />
+
+</div>
+
+---
+
+<div align="center">
+
+# ◈ CONTRIBUTION MATRIX
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Heus143&bg_color=080D1C&color=00F5FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=THE%20CODE%20EVOLUTION" />
+
+</div>
+
+---
+
+<div align="center">
+
+# ◈ PROFESSIONAL JOURNEY
+
+### DATA SCIENCE INTERN
+**Coding Rajas Technologies**
+
+`MAY 2024 — JULY 2024`
+
+Worked on practical data science and machine learning projects using Python.
+
+- Performed Exploratory Data Analysis.
+- Processed datasets using Pandas and NumPy.
+- Developed a Movie Recommendation System.
+- Worked on Credit Card Fraud Detection.
+- Evaluated machine learning models.
+
+---
+
+# ◈ BEYOND THE TERMINAL
+
+**What drives my development journey?**
+
+| DOMAIN | INTEREST |
+|:---|:---|
+| Artificial Intelligence | Intelligent applications |
+| Software Engineering | Scalable architecture |
+| Machine Learning | Predictive systems |
+| Full Stack Development | End-to-end products |
+| Cloud & DevOps | Deployment and infrastructure |
+| Open Source | Learning and collaboration |
+
+---
+
+# ◈ ESTABLISH CONNECTION
+
+### GOOD IDEAS GROW THROUGH COLLABORATION.
+
+<a href="https://www.linkedin.com/in/hemanthkumardivvela/">
+<img src="https://img.shields.io/badge/LINKEDIN-00F5FF?style=for-the-badge&logo=linkedin&logoColor=black" />
+</a>
+<a href="https://github.com/Heus143">
+<img src="https://img.shields.io/badge/GITHUB-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="mailto:kumardivvelaa@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-FFFFFF?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+</a>
+
+<br/><br/>
+
+📍 HYDERABAD, TELANGANA, INDIA
+
+💼 OPEN TO SOFTWARE ENGINEERING OPPORTUNITIES
+
+<br/>
+
+*"The future belongs to those who keep building."*
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:111B3D,100:050816&height=150&section=footer" width="100%" />
+
+<sub>ENGINEERED WITH CURIOSITY · POWERED BY INNOVATION · BUILT BY HEMANTH</sub>
+
+</div>
+```
