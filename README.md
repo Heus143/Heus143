@@ -203,15 +203,6 @@ A machine learning project focused on detecting potentially fraudulent transacti
 </div>
 
 ---
-
-## ◈ CONTRIBUTION JOURNEY
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Heus143&bg_color=101827&color=38BDF8&line=2DD4BF&point=F59E0B&area=true&hide_border=true&custom_title=CODE%20%7C%20LEARN%20%7C%20CREATE"/>
-
-</div>
-
 ---
 
 ## ◈ WHAT DRIVES ME
@@ -251,6 +242,33 @@ A machine learning project focused on detecting potentially fraudulent transacti
 *"Master the basics. Stay curious. Build things that matter."*
 
 **Don't measure progress only by what you know today. Measure it by what you are willing to learn, build and improve tomorrow.**
+
+---
+
+## ◈ LET'S GROW TOGETHER
+
+<div align="center">
+
+### YOUR FEEDBACK MATTERS!
+
+I'm continuously learning, building and improving my development skills.
+
+Have suggestions, ideas or opportunities to share?  
+I'd love to hear your thoughts and connect with fellow developers.
+
+<a href="https://www.linkedin.com/in/hemanthkumardivvela/"><img src="https://img.shields.io/badge/Share%20Your%20Feedback-Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+
+<br/><br/>
+
+**OPEN TO LEARNING · COLLABORATION · NEW OPPORTUNITIES**
+
+<br/>
+
+*"Every expert was once a beginner. Every great project started with an idea."*
+
+### THE JOURNEY CONTINUES. 🚀
+
+</div>
 
 <br/>
 
